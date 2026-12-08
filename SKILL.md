@@ -1,6 +1,6 @@
 ---
 name: diorama-journey
-description: Create narrated story videos through connected miniature 3D worlds, with one recurring character, object or signal carrying the story across chapters. Use for isometric diorama explainers, process journeys, project stories or narrated retrospectives that need 3D animation, chapter clips and matching presentation slides. Includes a Remotion and Three.js starter, voice generation, PPTX/PDF/ODP exports and production archives.
+description: "Create narrated miniature-3D diorama story videos (Remotion + Three.js), chapter clips, and slides from an outline."
 license: MIT
 metadata:
   version: "0.1.1"
