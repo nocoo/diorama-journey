@@ -3,7 +3,7 @@ name: diorama-journey
 description: "Create narrated miniature-3D diorama story videos (Remotion + Three.js), chapter clips, and slides from an outline."
 license: MIT
 metadata:
-  version: "0.1.1"
+  version: "0.1.2"
 ---
 
 # Diorama Journey
